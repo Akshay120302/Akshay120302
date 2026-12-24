@@ -8,17 +8,17 @@
 
 - 🔭 I’m currently working on **Content Automation AI** and improving/fixing issues of **Travel Planner AI** 
 
-- 🌱 I’m currently learning **Deep Learning**
+- 🌱 I’m currently learning **AWS and Deep Learning**
 
 - 📫 How to reach me **akshay.sinha335@gmail.com**
 
-- 📄 Know about my experiences : Worked at MathCo as an AI Engineer
+- 📄 Know about my experiences : Worked at MathCo as an AI Engineer and currently working as Data Scientist (AI and ML) in the core Engineering team at Astrikos.ai
 
 - ⚡ Fun fact **I play chess and kind of decent in it.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/akshay-sinha-741493242" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshay-sinha-741493242" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/akshaysinha1203" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshay-sinha-741493242" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
