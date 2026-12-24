@@ -1,4 +1,4 @@
-![MasterHead](Gittemplate.png)
+![MasterHead](ProfileCard.png)
 <h1 align="center">Hi 👋, I'm Akshay Sinha</h1>
 <h3 align="center">A Passionate Full-stack AI developer from India.</h3>
 
